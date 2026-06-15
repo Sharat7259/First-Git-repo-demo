@@ -1,0 +1,179 @@
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject
+$ git unit
+git: 'unit' is not a git command. See 'git --help'.
+
+The most similar command is
+        init
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject
+$ git init
+Initialized empty Git repository in C:/Users/shara/Desktop/movieproject/.git/
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git config --global user.name "sharat"
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git config --global user.email "sharatchiremath7259@gmail.com"
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .browserslistrc
+        .editorconfig
+        .gitignore
+        .vscode/
+        README.md
+        angular.json
+        karma.conf.js
+        package-lock.json
+        package.json
+        src/
+        tsconfig.app.json
+        tsconfig.json
+        tsconfig.spec.json
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git add -A
+warning: in the working copy of '.browserslistrc', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.editorconfig', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vscode/extensions.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vscode/launch.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.vscode/tasks.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'angular.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'karma.conf.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/app-routing.module.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/app.component.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/app.component.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/app.component.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/app.module.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/contact/contact.component.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/contact/contact.component.spec.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/contact/contact.component.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/bootstrap.min.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/environments/environment.prod.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/environments/environment.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/main.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/polyfills.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/test.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.app.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.spec.json', LF will be replaced by CRLF the next time Git touches it
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .browserslistrc
+        new file:   .editorconfig
+        new file:   .gitignore
+        new file:   .vscode/extensions.json
+        new file:   .vscode/launch.json
+        new file:   .vscode/tasks.json
+        new file:   README.md
+        new file:   angular.json
+        new file:   karma.conf.js
+        new file:   package-lock.json
+        new file:   package.json
+        new file:   src/app/app-routing.module.ts
+        new file:   src/app/app.component.css
+        new file:   src/app/app.component.html
+        new file:   src/app/app.component.spec.ts
+        new file:   src/app/app.component.ts
+        new file:   src/app/app.module.ts
+        new file:   src/app/contact/contact.component.css
+        new file:   src/app/contact/contact.component.html
+        new file:   src/app/contact/contact.component.spec.ts
+        new file:   src/app/contact/contact.component.ts
+        new file:   src/assets/.gitkeep
+        new file:   src/bootstrap.min.css
+        new file:   src/environments/environment.prod.ts
+        new file:   src/environments/environment.ts
+        new file:   src/favicon.ico
+        new file:   src/index.html
+        new file:   src/main.ts
+        new file:   src/polyfills.ts
+        new file:   src/styles.css
+        new file:   src/test.ts
+        new file:   tsconfig.app.json
+        new file:   tsconfig.json
+        new file:   tsconfig.spec.json
+
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git commit -m "first commit"
+[master (root-commit) cd4b7e0] first commit
+ 34 files changed, 21913 insertions(+)
+ create mode 100644 .browserslistrc
+ create mode 100644 .editorconfig
+ create mode 100644 .gitignore
+ create mode 100644 .vscode/extensions.json
+ create mode 100644 .vscode/launch.json
+ create mode 100644 .vscode/tasks.json
+ create mode 100644 README.md
+ create mode 100644 angular.json
+ create mode 100644 karma.conf.js
+ create mode 100644 package-lock.json
+ create mode 100644 package.json
+ create mode 100644 src/app/app-routing.module.ts
+ create mode 100644 src/app/app.component.css
+ create mode 100644 src/app/app.component.html
+ create mode 100644 src/app/app.component.spec.ts
+ create mode 100644 src/app/app.component.ts
+ create mode 100644 src/app/app.module.ts
+ create mode 100644 src/app/contact/contact.component.css
+ create mode 100644 src/app/contact/contact.component.html
+ create mode 100644 src/app/contact/contact.component.spec.ts
+ create mode 100644 src/app/contact/contact.component.ts
+ create mode 100644 src/assets/.gitkeep
+ create mode 100644 src/bootstrap.min.css
+ create mode 100644 src/environments/environment.prod.ts
+ create mode 100644 src/environments/environment.ts
+ create mode 100644 src/favicon.ico
+ create mode 100644 src/index.html
+ create mode 100644 src/main.ts
+ create mode 100644 src/polyfills.ts
+ create mode 100644 src/styles.css
+ create mode 100644 src/test.ts
+ create mode 100644 tsconfig.app.json
+ create mode 100644 tsconfig.json
+ create mode 100644 tsconfig.spec.json
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git remote add origin "https://github.com/Sharat7259/First-Git-repo-demo.git"
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$ git push origin master
+Enumerating objects: 41, done.
+Counting objects: 100% (41/41), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (39/39), done.
+Writing objects: 100% (41/41), 239.11 KiB | 1.99 MiB/s, done.
+Total 41 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/Sharat7259/First-Git-repo-demo.git
+ * [new branch]      master -> master
+
+shara@LAPTOP-60TEUEDH MINGW64 ~/Desktop/movieproject (master)
+$
